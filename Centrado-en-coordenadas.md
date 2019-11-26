@@ -1,12 +1,14 @@
+## Objetivo
 Sirve para que el mapa se inicie centrado en un punto especifico.
 
-El valor por defecto es: 
-
+## Valor por defecto
 ```
 centerCoordinates = {latitude: -32.659237, longitude: -56.082402}
 
 ```
 
-Se puede pasar otro valor como por ejemplo: 
+## Como usar
+Se puede pasar otro valor, debe ser un objeto con los atributos latitude y longitude.  
 
-![Como usar el parametro](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)
+## Demo
+![text alt](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)
