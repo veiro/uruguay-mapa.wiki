@@ -9,4 +9,4 @@ centerCoordinates = {latitude: -32.659237, longitude: -56.082402}
 
 Se puede pasar otro valor como por ejemplo: 
 
-![Farmers Market Finder - Animated gif demo](demo/demo.gif)
+![Como usar el parametro](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)
