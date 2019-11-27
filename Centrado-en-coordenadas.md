@@ -11,7 +11,7 @@ centerCoordinates = {latitude: -32.659237, longitude: -56.082402}
 Se puede pasar otro valor, debe ser un objeto con los atributos latitude y longitude.  
 
 ## Demo
-![text alt](https://trello-attachments.s3.amazonaws.com/5d8a9188aae9423ed1f210b9/5dddc8ddffec505d125c3f54/5ee4de52618c717d07c958b3d47c9873/1.1-_centrar_en_coordenadas.gif)
+![text alt](https://trello-attachments.s3.amazonaws.com/5d8a9188aae9423ed1f210b9/5dddc8ddffec505d125c3f54/fe6c263aa9c67c954220651261e27c51/1-_centrar_en_coordenadas.gif)
 
 ## Codigo de la demo
 ```
