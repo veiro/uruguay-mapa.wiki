@@ -12,3 +12,10 @@ Se puede pasar otro valor, debe ser un objeto con los atributos latitude y longi
 
 ## Demo
 ![text alt](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)
+
+## Codigo de la demo
+```
+<uruguay-mapa
+[centerCoordinates]="{latitude: -38.918195, longitude: -56.166603}"        
+></uruguay-mapa>
+```
